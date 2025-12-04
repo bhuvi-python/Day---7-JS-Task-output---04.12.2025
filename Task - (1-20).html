@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day - 7 JS Task 1-20</title>
+</head>
+<body>
+    <script>
+//Task - 1 Convert "javascript" to uppercase.  
+    let lowername="java script";
+    let output=lowername.toUpperCase();
+    document.write("<br>"+"Task - 1 : Convert javascript  to uppercase -   " +output);
+
+//Task -2 Convert "HELLO WORLD" to lowercase.  
+     let uppername="HELLO WORLD";
+     let output1=uppername.toLowerCase();
+     document.write("<br><br>"+"Task - 2 : Convert HELLO WORLD to lowercase -   " +output1);
+
+//Task - 3 Extract "Script" from "JavaScript" using slice().  
+    let text="JavaScript";
+    let sliceoutput=text.slice(4);
+    document.write("<br><br>"+"Task - 3 : Extract Script from JavaScript using slice() -   " +sliceoutput);
+
+    //Task - 4 Replace "bad" with "good" in "This is a bad day"
+     let word="This is a bad day";
+     let replaceoutput=word.replace("bad","good");
+     document.write("<br><br>"+"Task - 4 : Replace bad with good in This is a bad day :   " +replaceoutput);
+
+    // Task - 5 Check if "Coding" is present in "I love Coding!".  
+            let sentence="I love Coding";
+
+            if (sentence.includes("Coding")) 
+            {
+                document.write("<br><br>"+"Task - 5 : Check if Coding is present in I love Coding! :  Yes,Present!!");
+                }
+                else
+                {
+                document.write("<br><br>"+"Task - 5 : Check if Coding is present in I love Coding! :  NO,not Present!!");
+                }
+
+    //Task - 6 Find the position of "world" in "Hello world!". 
+              let position="Hello world!";
+              let positionoutput=position.indexOf("world");
+              document.write("<br><br>"+"Task -  : 6   Find the position of wrld in Hello world! is -   "+positionoutput);
+     
+    //Task - 7 Remove spaces from " Trim me ""
+               let a = "   Trim me  ";
+               let spaceoutput=a.trim(); //remove starting and end extra spaces only
+               document.write("<br><br>"+"Task -  : 7   Remove spaces from  Trim me -   "+spaceoutput);
+
+    // Task - 8 Count the number of characters in "Programming".  
+                let c="Programming";
+                let count=c.length;
+                document.write("<br><br>"+"Task -  : 8  Count the number of characters in Programming   -  "+count);
+
+    //Task - 9 Check if "apple" starts with "a".  
+                let b="apple";
+                let check=b.startsWith("a");
+                document.write("<br><br>"+"Task -  : 9  Check if apple starts with a  -    "+check);
+              
+    //Task - 10 Split "banana,apple,orange" into an array.  
+               let fruits="banana,apple,orange";
+               let arr=fruits.split(',');
+               document.write("<br><br>" + "Task - 10 : Split banana,apple,orange into array -  " + arr);
+
+    //Task - 11 Repeat "JS " three times.  
+               let data="JS";
+               let routput=data.repeat("3");
+               document.write("<br><br>" + "Task - 11 : Repeat JS three times -  " + routput);
+
+    //Task - 12 Concatenate "Web" and " Development".  
+                 let word1="Web";
+                 let word2="Development";
+                 let woutput=word1.concat(word2);
+                 document.write("<br><br>" + "Task - 12 : Concatenate Web and Development -   "+ woutput);
+ 
+    //Task - 13 Validate if "user123" has at least 5 characters.
+                let user="user123";
+                let uoutput=user.length>=5;
+                document.write("<br><br>" + "Task - 13 : Validate if user123 has at least 5 characters -   "+ uoutput);
+ 
+    //Task - 14 Check if a string starts with a specific substring using .startsWith()
+                let a1="string";
+                let stroutput=a1.startsWith("s");
+                document.write("<br><br>" + "Task - 14 : Check if a string starts with a specific substring using .startsWith() -   "+ stroutput);
+    
+    //Task - 15 Check if a string ends with a specific substring using .endsWith()
+                let a2="string";
+                let stroutput1=a2.endsWith("g");
+                document.write("<br><br>" + "Task - 15 : Check if a string ends with a specific substring using .endsWith() -   "+ stroutput1);
+    
+    //Task - 16 Use .includes() to check for a word in a sentence
+                 let word3="Java script";
+                 let chk1=word3.includes("script");
+                 document.write("<br><br>" + "Task - 16 : Use .includes() to check for a word in a sentence -   "+ chk1);
+
+    //Task - 17 Convert a full name to initials (e.g., "John Doe" → "J.D.")
+              
+                let fullname = "John Doe";
+
+                let parts = fullname.split(" ");               // ["John", "Doe"]
+                let initials = parts.map(word => word[0])      // ["J", "D"]
+                                .join(".") + ".";             // "J.D."
+
+        document.write("<br><br>" + "Task - 17 : Convert full name to initials - " + initials);
+    
+    //Task - 18 Count how many times a letter appears in a string
+                        
+        let word4 = "string";
+        let letter = "r";
+        let count1 = 0;
+
+        for (let i = 0; i < word4.length; i++)
+        {
+            if (word4[i] === letter)
+            {
+                count1++;
+            }
+        }
+
+ document.write("<br><br>" + "Task - 18 : Count of " + letter + " in " + word4 + " - " + count1);
+   
+        //Task - 19 Find the longest word in a sentence
+        let data1="I am bhuvaneswari";
+        let dword=data1.split(" ");
+        let longest="";
+        for(let j = 0;j<dword.length;j++)
+        {
+            if(dword[j].length>longest.length)
+        {
+            longest=dword[j];
+        }
+        }
+        document.write("<br><br>" +"Task - 19 Longest word in the sentence - " + longest);
+        
+  //Task - 20 Capitalize the first letter of each word in a sentence
+  
+              let finalword="i am good girl";
+              let finaloutput=finalword.split(" ").map(finalword=>finalword.charAt(0).toUpperCase()+finalword.slice(1)).join(" ");
+               document.write("<br><br>" +"Task - 20 Capitalize the first letter of each word in a sentence - " + finaloutput);
+
+
+ </script>
+</body>
+</html>
